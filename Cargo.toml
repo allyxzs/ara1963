@@ -1,0 +1,18 @@
+[package]
+name = "ara1963"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1963 Indian Curry Spice Notebook - trilingual, local-first, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1963"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1963"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
